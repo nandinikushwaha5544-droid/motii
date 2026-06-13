@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise for Motii! ✨</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffe6e6, #ffb3b3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+        }
+        h2 { color: #ff4d4d; margin-bottom: 20px; }
+        p { font-size: 1.2rem; line-height: 1.6; color: #333; min-height: 120px; }
+        button {
+            background: #ff4d4d;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1rem;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+        button:hover { background: #ff1a1a; transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2 id="title">Surprise for Motii! ✨</h2>
+    <p id="text">🤪 Motii oo meri pyari dost... 🤪<br><br>(っಠ_ಠ)っ</p>
+    <button id="btn" onclick="nextFrame()">Next Shayari ➡️</button>
+</div>
+
+<script>
+    const shayari = [
+        "tarif kru teri ya chup hi rhu? 😰<br><br>⊂(⊙_⊙)⊃",
+        "bhagvan ne bhej to tha tujhe bheja dekar... 🧠<br><br>(ू•ᴗ•ू) ??",
+        "pr vo 'bhejaa' raste me hi gir gya, me kya kru! 🤷‍♀️<br><br>┗(😂)┓",
+        "✨ lekin jesi bhi h, meri ek lauti cartoon h tu muh bnane vali! ✨",
+        "🥳 i miss you meri single dost (Motii)! ❤️ 🥳<br><br>ab jaldi party de!"
+    ];
+    
+    let index = 0;
+
+    function nextFrame() {
+        if (index < shayari.length) {
+            document.getElementById("text").innerHTML = shayari[index];
+            index++;
+            if(index === shayari.length) {
+                document.getElementById("btn").innerText = "Yay! ❤️";
+                document.getElementById("title").innerText = "Miss You! 🥺";
+            }
+        } else {
+            alert("खत्म! अब अपनी दोस्त को ये लिंक भेज दो! 😉");
+        }
+    }
+</script>
+
+</body>
+</html>
